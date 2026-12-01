@@ -1,5 +1,5 @@
 {
-  "name": "@showos/mmcal",
+  "name": "shwe-cal",
   "version": "0.1.0",
   "description": "Zero-dependency Myanmar calendar engine with holidays, astrology, zodiac and formatting",
   "keywords": [
@@ -69,11 +69,12 @@
     "check": "npm run typecheck && npm test && npm run build && npm run size",
     "prepublishOnly": "npm run check"
   },
-  "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
-  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/showOS/mmcal.git"
-  }
+    "url": "git+https://github.com/showOS/shwe-cal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/showOS/shwe-cal/issues"
+  },
+  "homepage": "https://github.com/showOS/shwe-cal#readme"
 }

@@ -1,4 +1,4 @@
-# @showos/mmcal — Design Notes
+# shwe-cal — Design Notes
 
 This file records the design decisions behind the current implementation.
 The shipped documentation is `README.md`.
@@ -115,11 +115,12 @@ Measured from `dist`:
 
 ## Publishing
 
-The package name is `@showos/mmcal` and `publishConfig` points at
-GitHub Packages. The GitHub Actions workflow uses `GITHUB_TOKEN` with
-`packages: write`.
+The package name is `shwe-cal` and it targets the default npm registry.
+The publish workflow expects an `NPM_TOKEN` secret.
 
-Consumers need an `.npmrc` with the `@showos` registry and a token.
+If you need private GitHub Packages or private npm, use a scoped name
+such as `@showos/shwe-cal` and set `publishConfig.registry` accordingly.
+GitHub Packages does not accept unscoped package names.
 
 ## Known limitations
 
