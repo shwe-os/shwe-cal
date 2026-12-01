@@ -1,6 +1,6 @@
 {
   "name": "@shwe-os/shwe-cal",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency Myanmar calendar engine with holidays, astrology, zodiac and formatting",
   "keywords": [
     "myanmar",

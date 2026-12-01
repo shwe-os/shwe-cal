@@ -267,7 +267,7 @@ export const HOLIDAY_META: Readonly<Record<string, HolidayMeta>> = {
   national: { names: ['National Day', 'အမျိုးသားနေ့'], type: 'public', calendar: 'myanmar' },
   karenNewYear: { names: ["Karen New Year's Day", 'ကရင်နှစ်သစ်ကူးနေ့'], type: 'public', calendar: 'myanmar' },
   tabaung: { names: ['Tabaung Pwe', 'တပေါင်းလပြည့်ပွဲတော်'], type: 'traditional', calendar: 'myanmar' },
-  thingyanAkyo: { names: ['Thingyan Akyo', 'သင်္ကြန် အကျော်'], type: 'traditional', calendar: 'myanmar' },
+  thingyanAkyo: { names: ['Thingyan Akyo', 'သင်္ကြန် အကြို'], type: 'traditional', calendar: 'myanmar' },
   thingyanAkya: { names: ['Thingyan Akya', 'သင်္ကြန် အကျ'], type: 'traditional', calendar: 'myanmar' },
   thingyanAkyat: { names: ['Thingyan Akyat', 'သင်္ကြန် အကြတ်'], type: 'traditional', calendar: 'myanmar' },
   thingyanAtat: { names: ['Thingyan Atat', 'သင်္ကြန် အတက်'], type: 'public', calendar: 'myanmar' },

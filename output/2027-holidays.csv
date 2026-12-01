@@ -1,0 +1,22 @@
+date,weekday,key,name_en,name_my,type,myanmar_date,myanmar_year,myanmar_month,myanmar_day,jdn
+2027-01-01,Friday,newYear,"New Year's Day","နှစ်သစ်ကူးနေ့",public,"၁၃၈၈ နတ်တော် လဆုတ် ၈",1388,9,23,2461407
+2027-01-04,Monday,independence,"Independence Day","လွတ်လပ်ရေးနေ့",public,"၁၃၈၈ နတ်တော် လဆုတ် ၁၁",1388,9,26,2461410
+2027-01-08,Friday,karenNewYear,"Karen New Year's Day","ကရင်နှစ်သစ်ကူးနေ့",public,"၁၃၈၈ ပြာသို လဆန်း ၁",1388,10,1,2461414
+2027-02-12,Friday,union,"Union Day","ပြည်ထောင်စုနေ့",public,"၁၃၈၈ တပို့တွဲ လဆန်း ၆",1388,11,6,2461449
+2027-03-02,Tuesday,peasants,"Peasants' Day","တောင်သူလယ်သမားနေ့",public,"၁၃၈၈ တပို့တွဲ လဆုတ် ၉",1388,11,24,2461467
+2027-03-22,Monday,tabaung,"Tabaung Pwe","တပေါင်းလပြည့်ပွဲတော်",traditional,"၁၃၈၈ တပေါင်း လပြည့် ၁၅",1388,12,15,2461487
+2027-03-27,Saturday,resistance,"Resistance Day","တော်လှန်ရေးနေ့",public,"၁၃၈၈ တပေါင်း လဆုတ် ၅",1388,12,20,2461492
+2027-04-13,Tuesday,thingyanAkyo,"Thingyan Akyo","သင်္ကြန် အကြို",traditional,"၁၃၈၈ နှောင်းတန်ခူး လဆန်း ၇",1388,13,7,2461509
+2027-04-14,Wednesday,thingyanAkya,"Thingyan Akya","သင်္ကြန် အကျ",traditional,"၁၃၈၈ နှောင်းတန်ခူး လဆန်း ၈",1388,13,8,2461510
+2027-04-15,Thursday,thingyanAkyat,"Thingyan Akyat","သင်္ကြန် အကြတ်",traditional,"၁၃၈၈ နှောင်းတန်ခူး လဆန်း ၉",1388,13,9,2461511
+2027-04-16,Friday,thingyanAtat,"Thingyan Atat","သင်္ကြန် အတက်",public,"၁၃၈၈ နှောင်းတန်ခူး လဆန်း ၁၀",1388,13,10,2461512
+2027-04-17,Saturday,myanmarNewYear,"Myanmar New Year's Day","မြန်မာနှစ်ဆန်းတစ်ရက်",public,"၁၃၈၉ တန်ခူး လဆန်း ၁၁",1389,1,11,2461513
+2027-05-01,Saturday,labour,"Labour Day","အလုပ်သမားနေ့",public,"၁၃၈၉ တန်ခူး လဆုတ် ၁၀",1389,1,25,2461527
+2027-05-20,Thursday,buddha,"Buddha Day","ကဆုန်လပြည့်ဗုဒ္ဓနေ့",religious,"၁၃၈၉ ကဆုန် လပြည့် ၁၅",1389,2,15,2461546
+2027-07-18,Sunday,lentStart,"Start of Buddhist Lent","ဝါဆိုလပြည့်နေ့",religious,"၁၃၈၉ ဝါဆို လပြည့် ၁၅",1389,4,15,2461605
+2027-07-19,Monday,martyrs,"Martyrs' Day","အာဇာနည်နေ့",public,"၁၃၈၉ ဝါဆို လဆုတ် ၁",1389,4,16,2461606
+2027-10-15,Friday,lentEnd,"End of Buddhist Lent","သီတင်းကျွတ်လပြည့်နေ့",religious,"၁၃၈၉ သီတင်းကျွတ် လပြည့် ၁၅",1389,7,15,2461694
+2027-11-13,Saturday,tazaungdaing,"Tazaungdaing","တန်ဆောင်တိုင်ပွဲတော်",traditional,"၁၃၈၉ တန်ဆောင်မုန်း လပြည့် ၁၅",1389,8,15,2461723
+2027-11-23,Tuesday,national,"National Day","အမျိုးသားနေ့",public,"၁၃၈၉ တန်ဆောင်မုန်း လဆုတ် ၁၀",1389,8,25,2461733
+2027-12-25,Saturday,christmas,"Christmas Day","ခရစ္စမတ်နေ့",public,"၁၃၈၉ နတ်တော် လဆုတ် ၁၂",1389,9,27,2461765
+2027-12-28,Tuesday,karenNewYear,"Karen New Year's Day","ကရင်နှစ်သစ်ကူးနေ့",public,"၁၃၈၉ ပြာသို လဆန်း ၁",1389,10,1,2461768
