@@ -1,0 +1,79 @@
+{
+  "name": "@showos/mmcal",
+  "version": "0.1.0",
+  "description": "Zero-dependency Myanmar calendar engine with holidays, astrology, zodiac and formatting",
+  "keywords": [
+    "myanmar",
+    "burmese",
+    "calendar",
+    "myanmar-calendar",
+    "thingyan",
+    "watat",
+    "mahabote",
+    "zodiac",
+    "holidays",
+    "zero-dependency",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./core": {
+      "import": {
+        "types": "./dist/core.d.ts",
+        "default": "./dist/core.js"
+      },
+      "require": {
+        "types": "./dist/core.d.cts",
+        "default": "./dist/core.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "sideEffects": false,
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "size": "node scripts/size.mjs",
+    "bench": "npm run build && node bench/bench.mjs",
+    "check": "npm run typecheck && npm test && npm run build && npm run size",
+    "prepublishOnly": "npm run check"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/showOS/mmcal.git"
+  }
+}
