@@ -248,10 +248,14 @@ traditional rules, but historical official holidays are not included.
 ## Limitations
 
 - The library does not know official government office closures.
+- Gregorian conversion is proleptic; the 1752 British calendar switch is
+  not modelled.
 - Chinese zodiac in `gregorian` mode is a simplification; use `lichun` or
   `myanmar` if you need a boundary closer to tradition.
 - Astrology is traditional, not scientific.
 - Supported Myanmar year range is 0–3000.
+- Subpath exports such as `@showos/mmcal/core` need a modern Node or
+  bundler. Node 10 only resolves the main entry.
 
 ## License
 
