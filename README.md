@@ -1,4 +1,4 @@
-# shwe-cal
+# @shwe-os/shwe-cal
 
 A zero-dependency, TypeScript-first Myanmar calendar engine.
 
@@ -40,13 +40,13 @@ any supported year.
 Published publicly on npm — no token or registry configuration needed.
 
 ```bash
-npm install shwe-cal
+npm install @shwe-os/shwe-cal
 ```
 
 ```bash
-pnpm add shwe-cal
-yarn add shwe-cal
-bun add shwe-cal
+pnpm add @shwe-os/shwe-cal
+yarn add @shwe-os/shwe-cal
+bun add @shwe-os/shwe-cal
 ```
 
 You can also install directly from GitHub (requires a build, which npm runs
@@ -59,7 +59,7 @@ npm install github:shwe-os/shwe-cal
 ## Quick start
 
 ```ts
-import { myanmar, formatMyanmar, jdn, holidaysOf } from 'shwe-cal';
+import { myanmar, formatMyanmar, jdn, holidaysOf } from '@shwe-os/shwe-cal';
 
 const date = myanmar('2026-12-01');
 
@@ -85,7 +85,7 @@ holidaysOf(2026);      // deterministic holidays only
 If you only need date conversion, import the kernel:
 
 ```ts
-import { jdn, j2m, m2j, thingyan } from 'shwe-cal/core';
+import { jdn, j2m, m2j, thingyan } from '@shwe-os/shwe-cal/core';
 
 const day = jdn(2026, 12, 1);   // 2461376
 const parts = j2m(day);         // { year: 1388, month: 8, day: 22, yearType: 2 }
@@ -126,7 +126,7 @@ Myanmar month numbers:
 ### Astrology
 
 ```ts
-import { astroFlags, decodeAstro, mahabote } from 'shwe-cal';
+import { astroFlags, decodeAstro, mahabote } from '@shwe-os/shwe-cal';
 
 const flags = astroFlags(day);
 const info = decodeAstro(flags);
@@ -148,7 +148,7 @@ import {
   chineseZodiac,
   chineseZodiacAt,
   myanmarZodiac,
-} from 'shwe-cal';
+} from '@shwe-os/shwe-cal';
 
 westernZodiac(12, 1);            // { sign: 'Sagittarius', signMy: 'ဓနု' }
 chineseZodiac(2026);             // { sign: 'Horse', signMy: 'မြင်း', index: 6 }
@@ -169,7 +169,7 @@ Chinese zodiac year bases:
 ### Holidays
 
 ```ts
-import { holidaysOf, isHoliday, isWorkingDay } from 'shwe-cal';
+import { holidaysOf, isHoliday, isWorkingDay } from '@shwe-os/shwe-cal';
 
 holidaysOf(2026);
 isHoliday(jdn(2026, 4, 16));
@@ -183,7 +183,7 @@ substitute days are not.
 ### Formatting
 
 ```ts
-import { formatMyanmar, formatGregorian } from 'shwe-cal';
+import { formatMyanmar, formatGregorian } from '@shwe-os/shwe-cal';
 
 formatMyanmar(day, 'yyyy M P f');        // English
 formatMyanmar(day, 'yyyy M P f', 'my');  // Burmese digits and names
@@ -202,7 +202,7 @@ The ergonomic `myanmar()` function accepts:
 - a Julian Day Number
 
 ```ts
-import { myanmar, toJdn } from 'shwe-cal';
+import { myanmar, toJdn } from '@shwe-os/shwe-cal';
 
 myanmar('2026-12-01');
 myanmar({ year: 2026, month: 12, day: 1 });
@@ -218,9 +218,9 @@ Measured from the published build:
 
 | Entry | Raw | Gzip | Brotli |
 | --- | ---: | ---: | ---: |
-| `shwe-cal` (ESM) | ~20 KB | ~6.8 KB | ~6.2 KB |
-| `shwe-cal` (CJS) | ~20.5 KB | ~7.1 KB | ~6.4 KB |
-| `shwe-cal/core` (ESM) | ~4.3 KB | ~2.0 KB | ~1.9 KB |
+| `@shwe-os/shwe-cal` (ESM) | ~20 KB | ~6.8 KB | ~6.2 KB |
+| `@shwe-os/shwe-cal` (CJS) | ~20.5 KB | ~7.1 KB | ~6.4 KB |
+| `@shwe-os/shwe-cal/core` (ESM) | ~4.3 KB | ~2.0 KB | ~1.9 KB |
 
 Bundlers can tree-shake the main ESM entry, so a core-only consumer pays
 roughly the core size even when importing from the main entry.
@@ -261,7 +261,7 @@ traditional rules, but historical official holidays are not included.
   `myanmar` if you need a boundary closer to tradition.
 - Astrology is traditional, not scientific.
 - Supported Myanmar year range is 0–3000.
-- Subpath exports such as `shwe-cal/core` need a modern Node or
+- Subpath exports such as `@shwe-os/shwe-cal/core` need a modern Node or
   bundler. Node 10 only resolves the main entry.
 
 ## License
