@@ -1,4 +1,4 @@
-# @shwe-os/shwe-cal — Design Notes
+# shwe-cal — Design Notes
 
 This file records the design decisions behind the current implementation.
 The shipped documentation is `README.md`.
@@ -115,15 +115,13 @@ Measured from `dist`:
 
 ## Publishing
 
-The package name is `@shwe-os/shwe-cal` and it is published to GitHub
-Packages (private, inherited from the private repository). The workflow
-uses `GITHUB_TOKEN` with `packages: write`.
+The package name is `shwe-cal` and it is published publicly to npm at
+`https://registry.npmjs.org`. The repository is public, so consumers can
+install without a token or `.npmrc` configuration.
 
-Consumers need an `.npmrc` with the `@shwe-os` registry and a token that
-can read packages.
-
-For npmjs private instead, the npm org `shwe-os` must own the scope and a
-paid npm plan is required.
+The publish workflow runs on `v*` tags and authenticates with the
+repository secret `NPM_TOKEN` (a granular npm access token with read/write
+permission for the `shwe-cal` package).
 
 ## Known limitations
 
